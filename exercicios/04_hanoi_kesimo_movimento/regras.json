@@ -1,0 +1,10 @@
+{
+  "linguagens": [
+    "c",
+    "cpp",
+    "py"
+  ],
+  "tempo_limite": 3,
+  "obrigatorio": [],
+  "proibido": []
+}

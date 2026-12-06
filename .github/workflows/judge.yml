@@ -1,0 +1,39 @@
+name: Julga exercícios e atualiza status
+
+on:
+  pull_request:
+    paths:
+      - "exercicios/**"
+      - "scripts/judge.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  judge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Julga as soluções (testes + ASan/UBSan)
+        run: python scripts/judge.py
+
+      - name: Commita a tabela atualizada
+        if: always()
+        run: |
+          if git diff --quiet -- exercicios/README.md; then
+            echo "Nada para commitar."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add exercicios/README.md
+          git commit -m "chore: atualiza status dos exercícios"
+          git push

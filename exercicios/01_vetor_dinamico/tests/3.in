@@ -1,0 +1,51 @@
+50
+erase -1
+push -335721553
+push 924456639
+push 824040352
+push 151780402
+pop
+set 0 462085713
+set 0 -340633694
+get 1
+pop
+push -153224196
+insert -1 -8824850
+size
+size
+pop
+push 240354936
+push 865242468
+push -437414600
+pop
+erase -1
+set -1 624538049
+get 0
+push -393850568
+insert -1 -7464305
+push 753136658
+size
+pop
+get 4
+pop
+push -162221028
+get 0
+size
+set 0 127455845
+push -916513068
+get 3
+set 3 -553695496
+insert 2 -592039035
+insert 0 248661562
+push 244015390
+size
+erase 3
+get 4
+set 5 81867977
+pop
+insert 2 -254667493
+set 8 327267357
+push 573599858
+get -2
+erase 0
+push -857776150

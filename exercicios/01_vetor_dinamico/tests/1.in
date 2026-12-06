@@ -1,0 +1,13 @@
+12
+push 10
+push 20
+push 30
+size
+get 1
+insert 0 5
+get 0
+erase 2
+size
+pop
+pop
+pop

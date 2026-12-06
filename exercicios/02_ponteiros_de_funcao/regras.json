@@ -1,0 +1,25 @@
+{
+  "linguagens": [
+    "c"
+  ],
+  "tempo_limite": 2,
+  "obrigatorio": [
+    {
+      "padrao": "\\bqsort\\s*\\(",
+      "motivo": "a ordenação usa qsort da stdlib"
+    },
+    {
+      "padrao": "\\(\\s*\\*\\s*\\w*\\s*\\)\\s*\\(",
+      "motivo": "declarar um ponteiro de função, ex.: typedef int (*Comparador)(const Aluno *, const Aluno *)"
+    },
+    {
+      "padrao": "\\b(malloc|calloc)\\s*\\(",
+      "motivo": "os registros ficam na heap (malloc/calloc)"
+    },
+    {
+      "padrao": "\\bfree\\s*\\(",
+      "motivo": "a memória da heap é liberada com free no fim"
+    }
+  ],
+  "proibido": []
+}

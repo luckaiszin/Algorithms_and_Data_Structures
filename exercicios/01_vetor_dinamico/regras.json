@@ -1,0 +1,22 @@
+{
+  "linguagens": [
+    "c"
+  ],
+  "tempo_limite": 2,
+  "obrigatorio": [
+    {
+      "padrao": "\\brealloc\\s*\\(",
+      "motivo": "o vetor cresce e encolhe com realloc"
+    },
+    {
+      "padrao": "\\bfree\\s*\\(",
+      "motivo": "a memória da heap é liberada com free no fim"
+    }
+  ],
+  "proibido": [
+    {
+      "padrao": "\\[\\s*\\d{4,}\\s*\\]",
+      "motivo": "nada de vetor estático grande: o armazenamento vem da heap"
+    }
+  ]
+}

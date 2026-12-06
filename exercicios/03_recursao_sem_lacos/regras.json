@@ -1,0 +1,46 @@
+{
+  "linguagens": [
+    "c",
+    "cpp"
+  ],
+  "tempo_limite": 2,
+  "obrigatorio": [],
+  "proibido": [
+    {
+      "padrao": "\\bfor\\b",
+      "motivo": "sem laços: use recursão"
+    },
+    {
+      "padrao": "\\bwhile\\b",
+      "motivo": "sem laços: use recursão"
+    },
+    {
+      "padrao": "\\bdo\\b",
+      "motivo": "sem laços: use recursão"
+    },
+    {
+      "padrao": "\\bgoto\\b",
+      "motivo": "sem goto: use recursão"
+    },
+    {
+      "padrao": "\\bfor_each\\b|\\btransform\\s*\\(|\\baccumulate\\s*\\(",
+      "motivo": "sem algoritmos da STL que escondem o laço"
+    },
+    {
+      "padrao": "\\breverse\\s*\\(|\\bstrrev\\s*\\(",
+      "motivo": "inverte e palindromo são recursivos, sem reverse/strrev"
+    },
+    {
+      "padrao": "\\b__gcd\\b|\\bgcd\\s*\\(",
+      "motivo": "mdc é recursivo (Euclides), sem gcd pronto"
+    },
+    {
+      "padrao": "\\bpowl?\\s*\\(",
+      "motivo": "potencia é recursiva, sem pow"
+    },
+    {
+      "padrao": "\\bbitset\\b|\\b_?itoa\\s*\\(",
+      "motivo": "binario é recursivo, sem bitset/itoa"
+    }
+  ]
+}
